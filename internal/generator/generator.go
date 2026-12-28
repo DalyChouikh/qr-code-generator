@@ -9,7 +9,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/DalyChouikh/internal/config"
+	"github.com/DalyChouikh/qr-code-generator/internal/config"
 	"github.com/skip2/go-qrcode"
 )
 

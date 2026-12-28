@@ -8,7 +8,7 @@ package ui
 import (
 	"strings"
 
-	"github.com/DalyChouikh/internal/templates"
+	"github.com/DalyChouikh/qr-code-generator/internal/templates"
 	"github.com/charmbracelet/bubbles/textinput"
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"

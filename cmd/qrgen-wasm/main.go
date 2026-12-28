@@ -10,9 +10,9 @@ import (
 	"strings"
 	"syscall/js"
 
-	"github.com/DalyChouikh/internal/config"
-	"github.com/DalyChouikh/internal/generator"
-	"github.com/DalyChouikh/internal/templates"
+	"github.com/DalyChouikh/qr-code-generator/internal/config"
+	"github.com/DalyChouikh/qr-code-generator/internal/generator"
+	"github.com/DalyChouikh/qr-code-generator/internal/templates"
 )
 
 // contentTypeKeys are the stable identifiers the website uses; display names may change freely.

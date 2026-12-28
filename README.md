@@ -65,7 +65,7 @@ sudo mv qrgen /usr/local/bin/
 ### Using Go Install
 
 ```bash
-go install github.com/DalyChouikh/cmd/qrgen@latest
+go install github.com/DalyChouikh/qr-code-generator/cmd/qrgen@latest
 ```
 
 ### From Source
