@@ -22,7 +22,7 @@ interface Method {
 
 const goInstall: Method = {
   title: "With Go",
-  command: "go install github.com/DalyChouikh/cmd/qrgen@latest",
+  command: "go install github.com/DalyChouikh/qr-code-generator/cmd/qrgen@latest",
   note: "Needs Go 1.25 or newer.",
 };
 

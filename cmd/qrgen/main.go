@@ -9,11 +9,11 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/DalyChouikh/internal/config"
-	"github.com/DalyChouikh/internal/generator"
-	"github.com/DalyChouikh/internal/history"
-	"github.com/DalyChouikh/internal/ui"
-	"github.com/DalyChouikh/internal/updater"
+	"github.com/DalyChouikh/qr-code-generator/internal/config"
+	"github.com/DalyChouikh/qr-code-generator/internal/generator"
+	"github.com/DalyChouikh/qr-code-generator/internal/history"
+	"github.com/DalyChouikh/qr-code-generator/internal/ui"
+	"github.com/DalyChouikh/qr-code-generator/internal/updater"
 	tea "github.com/charmbracelet/bubbletea"
 )
 

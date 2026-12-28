@@ -1,4 +1,4 @@
-module github.com/DalyChouikh
+module github.com/DalyChouikh/qr-code-generator
 
 go 1.25.4
 

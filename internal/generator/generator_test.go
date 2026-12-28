@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/DalyChouikh/internal/config"
+	"github.com/DalyChouikh/qr-code-generator/internal/config"
 )
 
 func newConfig(format config.OutputFormat) *config.QRConfig {
