@@ -28,7 +28,7 @@ func main() {
 	if len(os.Args) > 1 {
 		switch os.Args[1] {
 		case "--version", "-v":
-			fmt.Printf("qrgen %s (commit: %s, built: %s)\n", version, commit, date)
+			fmt.Println(versionLine(version, commit, date))
 			os.Exit(0)
 
 		case "update", "--update":
